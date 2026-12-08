@@ -2,7 +2,7 @@
     "schema": 1,
     "generator": "tools/catalog.php",
     "organization": "DevelsCZSkeleton",
-    "updated": "2026-11-25",
+    "updated": "2026-12-08",
     "preview": false,
     "packages": [
         {
@@ -23,15 +23,15 @@
                 "url": "git@github.com:DevelsCZSkeleton/sk-platform-core.git"
             },
             "latest": {
-                "version": "1.0.0-rc.20",
-                "released": "2026-11-24",
+                "version": "1.0.0-rc.21",
+                "released": "2026-12-08",
                 "requires": {
                     "php": "^8.4",
                     "core": null,
                     "plugins": {},
                     "themes": {}
                 },
-                "changelog": "https://github.com/DevelsCZSkeleton/sk-platform-core/blob/v1.0.0-rc.20/CHANGELOG.md"
+                "changelog": "https://github.com/DevelsCZSkeleton/sk-platform-core/blob/v1.0.0-rc.21/CHANGELOG.md"
             },
             "stable": null
         },
@@ -813,8 +813,8 @@
                 "url": "git@github.com:DevelsCZSkeleton/sk-plugin-project-tools.git"
             },
             "latest": {
-                "version": "1.0.0-rc.5",
-                "released": "2026-11-25",
+                "version": "1.0.0-rc.6",
+                "released": "2026-12-08",
                 "requires": {
                     "php": "^8.4",
                     "core": "^1.0.0-rc.18",
@@ -823,7 +823,7 @@
                     },
                     "themes": {}
                 },
-                "changelog": "https://github.com/DevelsCZSkeleton/sk-plugin-project-tools/blob/v1.0.0-rc.5/CHANGELOG.md"
+                "changelog": "https://github.com/DevelsCZSkeleton/sk-plugin-project-tools/blob/v1.0.0-rc.6/CHANGELOG.md"
             },
             "stable": null
         },
@@ -1028,8 +1028,8 @@
                 "url": "git@github.com:DevelsCZSkeleton/sk-plugin-site-stats.git"
             },
             "latest": {
-                "version": "1.0.0-rc.5",
-                "released": "2026-11-25",
+                "version": "1.0.0-rc.6",
+                "released": "2026-12-08",
                 "requires": {
                     "php": "^8.4",
                     "core": "^1.0.0-rc.18",
@@ -1038,7 +1038,7 @@
                     },
                     "themes": {}
                 },
-                "changelog": "https://github.com/DevelsCZSkeleton/sk-plugin-site-stats/blob/v1.0.0-rc.5/CHANGELOG.md"
+                "changelog": "https://github.com/DevelsCZSkeleton/sk-plugin-site-stats/blob/v1.0.0-rc.6/CHANGELOG.md"
             },
             "stable": null
         },
@@ -1210,11 +1210,11 @@
                 "url": "git@github.com:DevelsCZSkeleton/sk-starter-kit.git"
             },
             "latest": {
-                "version": "1.0.0-rc.20",
-                "released": "2026-11-24",
+                "version": "1.0.0-rc.21",
+                "released": "2026-12-08",
                 "requires": {
                     "php": "^8.4",
-                    "core": "^1.0.0-rc.20",
+                    "core": "^1.0.0-rc.21",
                     "plugins": {
                         "users": "^1.0.0-rc.6"
                     },
@@ -1222,7 +1222,7 @@
                         "default": "^1.0.0-rc.4"
                     }
                 },
-                "changelog": "https://github.com/DevelsCZSkeleton/sk-starter-kit/blob/v1.0.0-rc.20/CHANGELOG.md"
+                "changelog": "https://github.com/DevelsCZSkeleton/sk-starter-kit/blob/v1.0.0-rc.21/CHANGELOG.md"
             },
             "stable": null
         },
