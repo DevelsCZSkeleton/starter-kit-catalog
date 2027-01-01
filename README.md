@@ -10,7 +10,7 @@ The plugins and themes of the Starter Kit, their newest releases and what each n
 |---|---|---|---|---|
 | Platform Core | `devels/sk-platform-core` | core | `1.0.0-rc.21` | 2026-12-08 |
 | Activity log | `devels/sk-plugin-activity-log` | plugin | `1.0.0-rc.5` | 2026-10-30 |
-| Advertising | `devels/sk-plugin-ads` | plugin | `1.0.0-rc.5` | 2026-11-25 |
+| Advertising | `devels/sk-plugin-ads` | plugin | `1.0.0-rc.6` | 2027-01-01 |
 | AI assistant | `devels/sk-plugin-ai-assistant` | plugin | `1.0.0-rc.1` | 2026-10-30 |
 | AI content | `devels/sk-plugin-ai-content` | plugin | `1.0.0-rc.2` | 2026-10-28 |
 | AI providers | `devels/sk-plugin-ai-providers` | plugin | `1.0.0-rc.3` | 2026-11-19 |

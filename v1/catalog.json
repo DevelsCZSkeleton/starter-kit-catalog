@@ -2,7 +2,7 @@
     "schema": 1,
     "generator": "tools/catalog.php",
     "organization": "DevelsCZSkeleton",
-    "updated": "2026-12-08",
+    "updated": "2027-01-01",
     "preview": false,
     "packages": [
         {
@@ -83,8 +83,8 @@
                 "url": "git@github.com:DevelsCZSkeleton/sk-plugin-ads.git"
             },
             "latest": {
-                "version": "1.0.0-rc.5",
-                "released": "2026-11-25",
+                "version": "1.0.0-rc.6",
+                "released": "2027-01-01",
                 "requires": {
                     "php": "^8.4",
                     "core": "^1.0.0-rc.18",
@@ -93,7 +93,7 @@
                     },
                     "themes": {}
                 },
-                "changelog": "https://github.com/DevelsCZSkeleton/sk-plugin-ads/blob/v1.0.0-rc.5/CHANGELOG.md"
+                "changelog": "https://github.com/DevelsCZSkeleton/sk-plugin-ads/blob/v1.0.0-rc.6/CHANGELOG.md"
             },
             "stable": null
         },
